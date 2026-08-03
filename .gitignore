@@ -1,0 +1,14 @@
+
+turkish-wiki-qa-4mil.parquet
+my_gpt2_turkish_model/
+
+
+.ipynb_checkpoints/
+
+
+__pycache__/
+*.pyc
+
+
+.DS_Store
+Thumbs.db
